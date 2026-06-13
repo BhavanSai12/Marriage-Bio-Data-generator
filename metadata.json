@@ -1,0 +1,6 @@
+{
+  "name": "Marriage Biodata Generator",
+  "description": "A production-ready application to generate marriage biodata PDFs in English and Telugu with photo support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
